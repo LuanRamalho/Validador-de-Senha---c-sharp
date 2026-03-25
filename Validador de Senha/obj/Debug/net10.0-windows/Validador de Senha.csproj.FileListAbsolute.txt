@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\bin\Debug\net10.0-windows\Validador de Senha.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\bin\Debug\net10.0-windows\Validador de Senha.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\bin\Debug\net10.0-windows\Validador de Senha.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\bin\Debug\net10.0-windows\Validador de Senha.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\bin\Debug\net10.0-windows\Validador de Senha.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\refint\Validador de Senha.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\Validador de Senha.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Validador de Senha\obj\Debug\net10.0-windows\ref\Validador de Senha.dll
